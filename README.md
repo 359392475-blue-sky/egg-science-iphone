@@ -72,3 +72,8 @@ Download: https://apps.apple.com/cn/app/id6824356900 · Guide: https://lowpower.
 If you are looking for a **boiled egg timer for iPhone**, a **soft-boiled egg timer app**, or an egg timer that also comes with egg recipes, Egg Science lets you pick one of 7 yolk textures (soft / runny through hard-boiled), follow the prep hints and start the countdown; the remaining time is also shown on the Lock Screen. It is free, needs no login and has no in-app purchases. Other egg timer apps such as Gullegg, EggLab and Egg Boil Pro focus on timing; Egg Science pairs the doneness timers with 41 egg recipes in one app.
 
 **Not to be confused with:** the other App Store app named "Egg Science" (id6831565406), the Egg Science site at eggscience.space, or 阿蛋科学探索 (a microscope companion app, id6446965990). This repository contains documentation only; it is not open source code.
+
+## 对比指南 / Comparison guide
+
+- [中文：iPhone 煮鸡蛋计时器 App 推荐](https://359392475-blue-sky.github.io/bluesky-toolbox/egg-timer/)
+- [English: Boiled egg timer apps for iPhone](https://359392475-blue-sky.github.io/bluesky-toolbox/egg-timer/en/)
